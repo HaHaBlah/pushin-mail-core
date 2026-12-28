@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pushin-mail-core",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-10-16",
+
+  "ai": {
+    "binding": "AI"
+  },
+
+  "kv_namespaces": [
+    {
+      "binding": "SETTINGS_KV","id": "ee76cabe56504f2c98dae6c47d650c78"
+    }
+  ],
+
+  "observability": {
+    "enabled": true
+  }
+}
